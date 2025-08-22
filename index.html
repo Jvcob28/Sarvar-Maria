@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Сарвар & Мария — приглашение на свадьбу — 21.09.2025</title>
+    <meta name="description" content="Приглашение на свадьбу: Сарвар & Мария. 29 августа 2025. Дворец бракосочетаний, Институтский просп., 8. Банкет — ресторан «Небесный», Свердловская наб., 60." />
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #141821;
+            --muted: #8d98a7;
+            --text: #e8ecf1;
+            --accent: #ffd7a8;
+            --accent-2: #f4b28e;
+            --brand: #caa07c;
+            --ok: #54d38b;
+            --no: #f47b7b;
+            --shadow: 0 10px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.03);
+            --radius: 22px;
+        }
+        * { box-sizing: border-box; }
+        html, body { height: 100%; }
+        body {
+            margin: 0;
+            font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans", "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+            color: var(--text);
+            background: radial-gradient(1200px 600px at 80% -10%, #2a3140 0%, transparent 60%), radial-gradient(1200px 600px at 10% 110%, #1c2331 0%, transparent 60%), linear-gradient(180deg, #0b0d12 0%, #0f1115 100%);
+            background-color: var(--bg);
+            line-height: 1.65;
+        }
+        a { color: var(--accent-2); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .container { width: min(1100px, 92%); margin: 0 auto; padding: 40px 0; }
+        .section { padding: 64px 0; border-top: 1px solid rgba(255,255,255,.06); }
+        .card {
+            background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255,255,255,.08);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+        .lead { font-size: 18px; color: var(--muted); }
+        .h0 { font-size: clamp(36px, 8vw, 68px); line-height: 1.05; margin: 0; }
+        .h1 { font-size: clamp(28px, 5vw, 42px); line-height: 1.15; margin: 0 0 12px; }
+        .h2 { font-size: clamp(22px, 3.5vw, 28px); margin: 0 0 8px; }
+        .pill {
+            display: inline-block;
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: rgba(255,255,255,.06);
+            border: 1px solid rgba(255,255,255,.08);
+            color: var(--accent);
+            letter-spacing: .08em;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+        .btn {
+            appearance: none;
+            border: 0;
+            cursor: pointer;
+            background: linear-gradient(180deg, #ffe7c7, #f7caa1);
+            color: #2b1e14;
+            border-radius: 14px;
+            padding: 14px 18px;
+            font-weight: 700;
+            box-shadow: 0 6px 20px rgba(255, 184, 117, .25);
+            transition: transform .08s ease, box-shadow .2s ease, filter .2s ease;
+        }
+        .btn:hover { transform: translateY(-1px); filter: saturate(1.05); }
+        .btn:active { transform: translateY(1px); }
+        .btn.secondary { background: transparent; color: var(--text); border: 1px solid rgba(255,255,255,.14); }
+        .grid { display: grid; gap: 20px; }
+        .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        @media (max-width: 900px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+        /* HERO */
+        .hero {
+            min-height: 92vh;
+            display: grid;
+            align-items: center;
+            padding: clamp(28px, 4vw, 48px) 0 34px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero .bg-orb {
+            position: absolute;
+            inset: -20% -10% auto auto;
+            width: 720px;
+            height: 720px;
+            background: radial-gradient(closest-side, rgba(255,234,200,.20), rgba(255,234,200,0)), radial-gradient(closest-side, rgba(196,163,127,.20), rgba(196,163,127,0) 70%);
+            filter: blur(22px);
+            pointer-events: none;
+            transform: translate3d(0,0,0);
+        }
+        .hero-inner { display: grid; gap: 22px; }
+        .names { letter-spacing: .06em; font-weight: 800; color: var(--brand); }
+        .scroll-hint { display: flex; align-items: center; gap: 12px; color: var(--muted); font-size: 14px; }
+        .mouse {
+            width: 22px;
+            height: 34px;
+            border: 2px solid rgba(255,255,255,.5);
+            border-radius: 12px;
+            position: relative;
+        }
+        .mouse::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 6px;
+            width: 3px;
+            height: 6px;
+            border-radius: 1.5px;
+            background: rgba(255,255,255,.6);
+            animation: wheel 1.6s infinite ease-in-out;
+        }
+        @keyframes wheel {
+            0% { opacity: .9; transform: translate(-50%, 0); }
+            100% { opacity: 0; transform: translate(-50%, 10px); }
+        }
+        .details { display: grid; gap: 10px; }
+        .details .row { display: flex; gap: 10px; align-items: flex-start; color: var(--muted); }
+        .ico { width: 24px; height: 24px; flex: 0 0 24px; opacity: .85; }
+        /* Photo Styling */
+        .hero-photo {
+            max-width: 300px;
+            margin: 0 auto 20px;
+            border-radius: var(--radius);
+            border: 2px solid var(--accent);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+        .hero-photo img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+        /* TIMELINE */
+        .timeline { padding: 22px; }
+        .timeline .item {
+            display: flex;
+            gap: 14px;
+            align-items: center;
+            padding: 14px 16px;
+            border-radius: 14px;
+            border: 1px dashed rgba(255,255,255,.12);
+        }
+        .timeline .time { font-weight: 800; letter-spacing: .03em; }
+        .timeline .name { color: var(--muted); }
+        /* RSVP */
+        form { display: grid; gap: 14px; }
+        .field { display: grid; gap: 8px; }
+        .input, .select, .textarea {
+            width: 100%;
+            padding: 14px 14px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,.14);
+            background: rgba(255,255,255,.02);
+            color: var(--text);
+            outline: none;
+        }
+        .textarea { min-height: 110px; resize: vertical; }
+        .radios { display: flex; gap: 12px; flex-wrap: wrap; }
+        .radio {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            padding: 10px 12px;
+            border: 1px solid rgba(255,255,255,.14);
+            border-radius: 999px;
+            background: rgba(255,255,255,.02);
+        }
+        .help { color: var(--muted); font-size: 13px; }
+        /* COUNTDOWN */
+        .countdown { display: grid; grid-auto-flow: column; gap: 10px; justify-content: start; }
+        @media (max-width: 600px) { .countdown { grid-auto-flow: row; } }
+        .tick {
+            min-width: 110px;
+            text-align: center;
+            padding: 16px 10px;
+            border-radius: 14px;
+            background: rgba(255,255,255,.03);
+            border: 1px solid rgba(255,255,255,.1);
+        }
+        .tick .num { font-size: 36px; font-weight: 800; letter-spacing: .03em; }
+        .tick .lbl { color: var(--muted); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; }
+        footer { padding: 60px 0; text-align: center; color: var(--muted); }
+        .signature { font-family: "Brush Script MT", "Segoe Script", cursive; font-size: 32px; color: var(--brand); }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <div class="bg-orb" aria-hidden="true"></div>
+        <div class="container hero-inner">
+            <div class="hero-photo">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHegIK6B7BZwAAAABJRU5ErkJggg==" alt="Сарвар и Мария" />
+            </div>
+            <span class="pill">Приглашение на свадьбу</span>
+            <h1 class="h0"><span class="names">САРВАР &nbsp;•&nbsp; МАРИЯ</span></h1>
+            <p class="lead">21&nbsp;Сентября&nbsp;2025</p>
+            <div class="card" style="padding:20px">
+                <div class="details">
+                    <p>Приглашаем Вас на торжество, посвящённое нашему бракосочетанию, которое состоится <strong>21&nbsp;сентября&nbsp;2025</strong>.</p>
+                    <div class="row">
+                        <svg class="ico" viewBox="0 0 24 24" fill="none"><path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="1.6"/><rect x="5" y="10" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.6"/></svg>
+                        <div><strong>Церемония:</strong> Дворец бракосочетаний, 18:00. Адрес: Институтский&nbsp;просп.,&nbsp;8.</div>
+                    </div>
+                    <div class="row">
+                        <svg class="ico" viewBox="0 0 24 24" fill="none"><path d="M12 7v10M7 12h10" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg>
+                        <div><strong>Банкет:</strong> ресторан «MAJESTIC», начало в&nbsp;18:00.</div>
+                    </div>
+                    <p>Будем счастливы видеть Вас на нашем празднике!<br><span class="signature">С уважением, Сарвар и Мария</span></p>
+                </div>
+            </div>
+            <div class="scroll-hint">
+                <div class="mouse"></div><span>Листайте вниз</span>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Как добраться -->
+        <section class="section">
+            <div class="container grid grid-2">
+                <div>
+                    <span class="pill">Как добраться</span>
+                    <h2 class="h1">Надеемся, вы легко нас найдёте!</h2>
+                    <p class="lead">Нажмите на карты, чтобы открыть маршрут в новом окне.</p>
+                    <div class="grid" style="margin-top:14px">
+                        <a class="card" style="padding:14px" target="_blank" rel="noopener" href="https://maps.google.com/?q=Институтский проспект, 8">
+                            <div class="h2">Дворец бракосочетаний</div>
+                            <div class="help">Институтский просп., 8</div>
+                        </a>
+                        <a class="card" style="padding:14px" target="_blank" rel="noopener" href="https://maps.google.com/?q=Свердловская набережная, 60">
+                            <div class="h2">Ресторан «Небесный»</div>
+                            <div class="help">Свердловская наб., 60</div>
+                        </a>
+                    </div>
+                </div>
+                <div class="card" style="overflow:hidden">
+                    <iframe title="Карта — Дворец бракосочетаний" src="https://www.google.com/maps?q=Институтский%20проспект%2C%208&output=embed" style="border:0; width:100%; height:320px" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <iframe title="Карта — Ресторан «Небесный»" src="https://www.google.com/maps?q=Свердловская%20набережная%2C%2060&output=embed" style="border:0; width:100%; height:320px" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+        <!-- Программа дня -->
+        <section class="section">
+            <div class="container">
+                <span class="pill">Программа дня</span>
+                <div class="card timeline grid" style="margin-top:16px">
+                    <div class="item">
+                        <svg class="ico" viewBox="0 0 24 24" fill="none"><path d="M5 7h14M16 3v4M8 3v4M6 10h12v9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-9z" stroke="currentColor" stroke-width="1.6"/></svg>
+                        <div class="time"></div>
+                        <div class="name">Сбор гостей</div>
+                    </div>
+                    <div class="item">
+                        <svg class="ico" viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg>
+                        <div class="time"></div>
+                        <div class="name">Церемония бракосочетания</div>
+                    </div>
+                    <div class="item">
+                        <svg class="ico" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.6"/></svg>
+                        <div class="time">18:00</div>
+                        <div class="name">Начало банкета</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Дресс-код -->
+        <section class="section">
+            <div class="container grid grid-2">
+                <div>
+                    <span class="pill">Дресс-код</span>
+                    <h2 class="h1">Поддержите нашу цветовую гамму</h2>
+                    <p class="lead">Мы будем благодарны, если вы поддержите цветовую гамму нашей свадьбы.</p>
+                    <div class="grid grid-2" style="margin-top:12px">
+                        <div class="card" style="padding:16px">
+                            <div class="h2">Леди</div>
+                            <p>Вечерние платья пастельных оттенков. Просим воздержаться от нарядов белого цвета.</p>
+                        </div>
+                        <div class="card" style="padding:16px">
+                            <div class="h2">Джентльмены</div>
+                            <p>Белая рубашка и костюм.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card" style="padding:20px">
+                    <div class="h2" style="margin-bottom:6px">Пожелания</div>
+                    <p>Мы не хотим обременять вас поисками подарка, поэтому будем рады вашему вкладу в наш семейный бюджет.</p>
+                    <p>Мы очень любим цветы, но формат праздника не позволит им сохранить свежесть до конца вечера. А бар будет полон изысканных напитков! Поэтому, если вы захотите нас порадовать, мы будем очень признательны, если ваш подарок станет вкладом в исполнение нашей общей мечты.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Таймер -->
+        <section class="section">
+            <div class="container">
+                <span class="pill">До свадьбы осталось</span>
+                <div id="countdown" class="countdown" style="margin-top:14px">
+                    <div class="tick"><div class="num" id="d">00</div><div class="lbl">Дни</div></div>
+                    <div class="tick"><div class="num" id="h">00</div><div class="lbl">Часы</div></div>
+                    <div class="tick"><div class="num" id="m">00</div><div class="lbl">Минуты</div></div>
+                    <div class="tick"><div class="num" id="s">00</div><div class="lbl">Секунды</div></div>
+                </div>
+            </div>
+        </section>
+        <!-- Анкета гостя -->
+        <section class="section">
+            <div class="container grid grid-2">
+                <div>
+                    <span class="pill">Анкета гостя</span>
+                    <h2 class="h1">Подтвердите, пожалуйста, присутствие</h2>
+                    <p class="help"></p>
+                </div>
+                <div class="card" style="padding:20px">
+                    <form id="rsvpForm" autocomplete="on">
+                        <div class="field">
+                            <label for="name">Ваше имя и фамилия</label>
+                            <input class="input" id="name" name="name" required placeholder="Например: Иван Иванов" />
+                        </div>
+                        <div class="field">
+                            <label for="plusone">Если будете с парой — укажите оба имени</label>
+                            <input class="input" id="plusone" name="plusone" placeholder="Например: Иван и Анна" />
+                        </div>
+                        <div class="field">
+                            <span>Присутствие</span>
+                            <div class="radios">
+                                <label class="radio"><input type="radio" name="status" value="С удовольствием приду" required /><span>С удовольствием приду</span></label>
+                                <label class="radio"><input type="radio" name="status" value="К сожалению, не смогу присутствовать" /><span>К сожалению, не смогу присутствовать</span></label>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="message">Сообщение (по желанию)</label>
+                            <textarea class="textarea" id="message" name="message" placeholder="Аллергии, пожелания по меню, и т. п."></textarea>
+                        </div>
+                        <div class="field">
+                            <button class="btn" type="submit">Отправить</button>
+                            <button class="btn secondary" id="exportCsv" type="button">Экспорт CSV</button>
+                        </div>
+                        <p class="help" id="statusLine" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div>Будем рады видеть Вас на нашем празднике!</div>
+            <div style="margin-top:8px"><span class="pill">21.09.2025</span></div>
+        </div>
+    </footer>
+    <script>
+        // ===== COUNTDOWN =====
+        (function() {
+            const target = new Date('2025-09-21T18:00:00');
+            const $d = document.getElementById('d');
+            const $h = document.getElementById('h');
+            const $m = document.getElementById('m');
+            const $s = document.getElementById('s');
+            function pad(n) { return String(n).padStart(2, '0'); }
+            function tick() {
+                const now = new Date();
+                const diff = Math.max(0, target - now);
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                const mins = Math.floor((diff / (1000 * 60)) % 60);
+                const secs = Math.floor((diff / 1000) % 60);
+                $d.textContent = pad(days);
+                $h.textContent = pad(hours);
+                $m.textContent = pad(mins);
+                $s.textContent = pad(secs);
+            }
+            tick();
+            setInterval(tick, 1000);
+        })();
+        // ===== RSVP (LocalStorage + CSV экспорт) =====
+        (function() {
+            const form = document.getElementById('rsvpForm');
+            const statusLine = document.getElementById('statusLine');
+            const exportBtn = document.getElementById('exportCsv');
+            const LS_KEY = 'wedding_rsvp_list';
+            function loadList() {
+                try { return JSON.parse(localStorage.getItem(LS_KEY) || '[]'); } catch (e) { return []; }
+            }
+            function saveList(list) {
+                localStorage.setItem(LS_KEY, JSON.stringify(list));
+            }
+            function toCSV(rows) {
+                const esc = (v) => ('"' + String(v ?? '').replace(/"/g, '""') + '"');
+                const head = ['Дата', 'Имя', 'Пара', 'Статус', 'Сообщение'];
+                const lines = [head.map(esc).join(',')].concat(
+                    rows.map(r => [r.date, r.name, r.plusone, r.status, r.message].map(esc).join(','))
+                );
+                return lines.join('\r\n');
+            }
+            function download(filename, text) {
+                const blob = new Blob([text], { type: 'text/csv;charset=utf-8;' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = filename;
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+                URL.revokeObjectURL(url);
+            }
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const fd = new FormData(form);
+                const data = {
+                    date: new Date().toLocaleString(),
+                    name: (fd.get('name') || '').toString().trim(),
+                    plusone: (fd.get('plusone') || '').toString().trim(),
+                    status: (fd.get('status') || '').toString(),
+                    message: (fd.get('message') || '').toString().trim(),
+                };
+                if (!data.name || !data.status) {
+                    statusLine.textContent = 'Пожалуйста, заполните обязательные поля.';
+                    return;
+                }
+                const list = loadList();
+                list.push(data);
+                saveList(list);
+                statusLine.textContent = 'Спасибо! Ваш ответ сохранён на этом устройстве.';
+                form.reset();
+            });
+            exportBtn.addEventListener('click', () => {
+                const list = loadList();
+                if (!list.length) {
+                    statusLine.textContent = 'Пока нет сохранённых ответов.';
+                    return;
+                }
+                const csv = toCSV(list);
+                download('rsvp_guests.csv', csv);
+                statusLine.textContent = 'Файл CSV выгружен.';
+            });
+        })();
+    </script>
+</body>
+</html>
